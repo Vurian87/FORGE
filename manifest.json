@@ -1,0 +1,1 @@
+{"name": "FORGE \u2013 Built by you", "short_name": "FORGE", "start_url": "./index.html", "display": "standalone", "background_color": "#0d0f12", "theme_color": "#0d0f12", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "id": "./", "scope": "./"}
