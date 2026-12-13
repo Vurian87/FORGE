@@ -1,3 +1,5 @@
+FORGE 0.4.2 – Portionsvorschau
+Live-Berechnung der Portionswerte. Basiswerte bleiben pro 100 g/ml.
 FORGE 0.4 – Mobile Beta
 
 Vor dem Update in 0.3 unter Profil ein JSON-Backup exportieren.
